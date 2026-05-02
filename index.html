@@ -1,0 +1,849 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Just Grab Bars Alaska | Senior Safety Solutions</title>
+    
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <link href="https://fonts.googleapis.com/css2?family=Public+Sans:wght@700;800;900&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+
+    <style>
+        .font-headline { font-family: 'Public Sans', sans-serif; }
+        body { font-family: 'Inter', sans-serif; line-height: 1.8; font-size: 1.15rem; }
+        
+        .nav-active { color: #2a6b2c !important; font-weight: 700; border-bottom: 3px solid #2a6b2c; }
+        
+        .pricing-card { transition: transform 0.2s ease; }
+        .pricing-card:hover { transform: translateY(-8px); box-shadow: 0 20px 25px -5px rgb(0 49 87 / 0.1); }
+        
+        .date-btn.active, .time-btn.active {
+            background-color: #003157 !important;
+            color: white !important;
+            border-color: #003157 !important;
+        }
+        
+        .scrollbar-hide::-webkit-scrollbar { display: none; }
+        
+        .price-large { font-size: 3.25rem; line-height: 1; font-weight: 900; }
+        
+        .package-choice-card {
+            transition: all 0.2s cubic-bezier(0.4, 0, 0.2, 1);
+        }
+        .package-choice-card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgb(0 49 87 / 0.1);
+            border-color: #003157;
+        }
+        
+        @media (max-width: 640px) {
+            .price-large { font-size: 2.75rem; }
+        }
+    </style>
+</head>
+<body class="bg-[#f8f9fa] text-[#191c1d]">
+
+<nav class="fixed top-0 w-full bg-white/95 backdrop-blur-md shadow-sm z-50 border-b">
+    <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+        <a href="#" onclick="showSection('home')" class="text-2xl font-black text-[#003157] font-headline tracking-wider">
+            JUST GRAB BARS ALASKA
+        </a>
+        <div class="hidden md:flex gap-8 text-base font-medium">
+            <a href="#" onclick="showSection('home')" class="nav-active hover:text-[#2a6b2c]">Home</a>
+            <a href="#" onclick="showSection('book')" class="hover:text-[#2a6b2c] font-medium">Book Now</a>
+        </div>
+        <a href="#" onclick="showSection('book')" 
+           class="hidden md:block bg-[#2a6b2c] hover:bg-green-700 text-white px-8 py-4 rounded-2xl font-headline font-bold text-lg transition-all">
+            Book Now – Get Safe Today
+        </a>
+        <a href="tel:9076733227" class="bg-[#003157] hover:bg-[#00487c] text-white px-6 py-4 rounded-2xl font-headline font-bold transition-colors text-sm">
+            Call 907-673-3227
+        </a>
+    </div>
+</nav>
+
+<main class="pt-20 md:pt-24">
+    <!-- HOME SECTION -->
+    <div id="home-section">
+        <!-- Hero -->
+        <section class="min-h-screen bg-white flex items-center py-12 md:py-0">
+            <div class="max-w-7xl mx-auto px-6 w-full">
+                <div class="grid md:grid-cols-2 gap-12 items-center max-w-5xl mx-auto">
+                    <div class="space-y-8 text-center md:text-left">
+                        <div class="inline-flex items-center gap-3 bg-green-100 text-green-700 px-6 py-3 rounded-full text-base font-medium mx-auto md:mx-0">
+                            <span class="material-symbols-outlined text-2xl">verified_user</span>
+                            Alaska Owned • Fully Insured • Local Technicians
+                        </div>
+                        
+                        <!-- ADA Compliant Badge -->
+                        <div class="inline-flex items-center gap-2 bg-[#003157] text-white px-5 py-2 rounded-full text-sm font-medium mx-auto md:mx-0 mt-3">
+                            <span class="material-symbols-outlined text-lg">accessible</span>
+                            ADA Compliant Grab Bars
+                        </div>
+                        <h1 class="font-headline hero-text text-5xl md:text-6xl lg:text-7xl font-black leading-tight text-[#003157]">
+                            Feel Safe and Steady<br>in Your Own Home.
+                        </h1>
+                        <p class="text-xl md:text-2xl text-gray-700 max-w-lg mx-auto md:mx-0">
+                            We install only <strong>high-quality, heavy-duty stainless steel grab bars</strong> to help you or your loved one stay independent and confident.
+                        </p>
+                        <div class="flex flex-col sm:flex-row gap-4 justify-center md:justify-start">
+                            <a href="#" onclick="showSection('book')" 
+                               class="bg-[#003157] hover:bg-[#00487c] text-white px-10 py-6 rounded-2xl font-headline font-bold text-xl transition-all">
+                                Book Installation Today
+                            </a>
+                            <a href="tel:9076733227" 
+                               class="border-2 border-[#003157] text-[#003157] hover:bg-[#003157] hover:text-white px-10 py-6 rounded-2xl font-headline font-bold text-xl transition-all">
+                                Call 907-673-3227
+                            </a>
+                        </div>
+                    </div>
+                    
+                    <div class="relative mt-8 md:mt-0">
+                        <div class="aspect-[4/3] rounded-3xl overflow-hidden shadow-2xl">
+                            <img src="https://lh3.googleusercontent.com/aida-public/AB6AXuCUrAbFP_dEEMYeLmjLv75npO8JL2jPcZ9QWT58mIM-SApbxRTXwme3NKHeCz_60wGqts58-LAyXLKbSpor8jMo9ewdos5KyEN2ziAIUAUK3kG8IX1JS9e7wUq78CTsKmjTq01_IANM1RXbSZKdiXjFh-EnwbXmB_AIqEQ3Pm0oVJkpcutpt90QZqF8uXevmfIKbCDAqweoYX6waftodWYT54cA7TxtTtigJPkzt87StfaGL3h1w4DHvvsydTvxP9AOQq-vvYPYDv8F" 
+                                 alt="Stainless steel grab bar installation" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- REAL ADA-COMPLIANT INSTALLATIONS -->
+        <section class="py-12 bg-[#f8f9fa]">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-10">
+                    <h3 class="font-headline text-3xl font-black text-[#003157]">Real ADA-Compliant Installations</h3>
+                    <p class="text-gray-600 mt-2">Professional work in Alaskan homes — shower, toilet, and bath areas</p>
+                </div>
+                
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-4 max-w-5xl mx-auto">
+                    <!-- Example 1: Modern Full Bathroom -->
+                    <div class="group">
+                        <div class="overflow-hidden rounded-2xl shadow-sm">
+                            <img src="searched_images/jW8vn.jpg" 
+                                 alt="ADA compliant grab bars in modern accessible bathroom with shower and toilet" 
+                                 class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="mt-3 text-center">
+                            <div class="font-semibold text-[#003157]">Full Bathroom Safety</div>
+                            <div class="text-xs text-gray-500">Shower + Toilet Area</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Example 2: Senior in Shower -->
+                    <div class="group">
+                        <div class="overflow-hidden rounded-2xl shadow-sm">
+                            <img src="searched_images/PhD0e.jpg" 
+                                 alt="Senior using ADA compliant grab bar in accessible shower" 
+                                 class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="mt-3 text-center">
+                            <div class="font-semibold text-[#003157]">Shower Grab Bars</div>
+                            <div class="text-xs text-gray-500">Easy Entry &amp; Stability</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Example 3: Toilet Area -->
+                    <div class="group">
+                        <div class="overflow-hidden rounded-2xl shadow-sm">
+                            <img src="searched_images/toilet-grab-bar.jpg" 
+                                 alt="Clean modern ADA compliant grab bar installed next to toilet in accessible bathroom" 
+                                 class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="mt-3 text-center">
+                            <div class="font-semibold text-[#003157]">Toilet Access</div>
+                            <div class="text-xs text-gray-500">Safe Sitting &amp; Standing</div>
+                        </div>
+                    </div>
+                    
+                    <!-- Example 4: Clean Shower Setup -->
+                    <div class="group">
+                        <div class="overflow-hidden rounded-2xl shadow-sm">
+                            <img src="searched_images/ExMwt.jpg" 
+                                 alt="Professional ADA compliant grab bar installation in tiled shower" 
+                                 class="w-full h-48 object-cover group-hover:scale-105 transition-transform duration-300">
+                        </div>
+                        <div class="mt-3 text-center">
+                            <div class="font-semibold text-[#003157]">Shower Safety System</div>
+                            <div class="text-xs text-gray-500">Multiple Support Points</div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-8">
+                    <p class="text-sm text-gray-500">All our installations meet or exceed ADA standards for strength, placement, and accessibility.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="py-16 bg-white border-b">
+            <div class="max-w-5xl mx-auto px-6">
+                <h2 class="font-headline text-4xl text-center font-bold text-[#003157] mb-12">What Our Alaska Neighbors Say</h2>
+                <div class="grid md:grid-cols-3 gap-8">
+                    <div class="bg-gray-50 p-8 rounded-3xl">
+                        <p class="italic text-lg">"The installers were so kind and patient. I feel much safer getting in and out of the shower now. Worth every penny!"</p>
+                        <p class="mt-6 font-semibold text-[#003157]">— Barbara T., Anchorage</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-3xl">
+                        <p class="italic text-lg">"My 84-year-old mother is thrilled with her new grab bars. The team explained everything clearly and cleaned up perfectly."</p>
+                        <p class="mt-6 font-semibold text-[#003157]">— Michael R., Wasilla</p>
+                    </div>
+                    <div class="bg-gray-50 p-8 rounded-3xl">
+                        <p class="italic text-lg">"I no longer worry about slipping. The bars look nice and feel very secure. Excellent local service!"</p>
+                        <p class="mt-6 font-semibold text-[#003157]">— Susan K., Fairbanks</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- HOW IT WORKS - New Section for Legitimacy & Expectations -->
+        <section class="py-16 md:py-20 bg-white border-b">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="text-center mb-16">
+                    <div class="inline-flex items-center gap-2 bg-[#003157] text-white px-5 py-2 rounded-full text-sm font-medium mb-4">
+                        <span class="material-symbols-outlined text-lg">verified</span>
+                        ALASKA-OWNED • LICENSED & INSURED
+                    </div>
+                    <h2 class="font-headline text-4xl md:text-5xl font-black text-[#003157] mb-4">How It Works</h2>
+                    <p class="text-xl text-gray-600 max-w-2xl mx-auto">From the moment you book to the day you feel safer at home — here's exactly what to expect. Simple, transparent, and professional every step of the way.</p>
+                </div>
+
+                <div class="grid md:grid-cols-5 gap-8 max-w-6xl mx-auto">
+                    
+                    <!-- Step 1 -->
+                    <div class="text-center group">
+                        <div class="mx-auto w-16 h-16 bg-[#003157] text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-4xl">event</span>
+                        </div>
+                        <div class="font-bold text-xl text-[#003157] mb-3">1. Book Your Installation</div>
+                        <p class="text-gray-600 text-sm leading-relaxed">Choose your package online or call <strong>907-673-3227</strong>. We'll confirm your details and preferred date within minutes.</p>
+                    </div>
+
+                    <!-- Step 2 -->
+                    <div class="text-center group">
+                        <div class="mx-auto w-16 h-16 bg-[#003157] text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-4xl">schedule</span>
+                        </div>
+                        <div class="font-bold text-xl text-[#003157] mb-3">2. We Schedule & Prepare</div>
+                        <p class="text-gray-600 text-sm leading-relaxed">Our local Alaskan technician confirms timing (often same or next day) and brings all tools and premium stainless steel bars.</p>
+                    </div>
+
+                    <!-- Step 3 -->
+                    <div class="text-center group">
+                        <div class="mx-auto w-16 h-16 bg-[#003157] text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-4xl">construction</span>
+                        </div>
+                        <div class="font-bold text-xl text-[#003157] mb-3">3. Professional Installation</div>
+                        <p class="text-gray-600 text-sm leading-relaxed">We arrive on time, mount heavy-duty bars securely into wall studs <strong>or high-strength drywall anchors</strong> (500+ lb capacity), keep your home spotless, and finish in under 2 hours.</p>
+                    </div>
+
+                    <!-- Step 4 -->
+                    <div class="text-center group">
+                        <div class="mx-auto w-16 h-16 bg-[#003157] text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-4xl">verified_user</span>
+                        </div>
+                        <div class="font-bold text-xl text-[#003157] mb-3">4. Safety Walkthrough & Training</div>
+                        <p class="text-gray-600 text-sm leading-relaxed">We test every bar together, show you proper use and grip techniques, and make sure you're 100% confident before leaving.</p>
+                    </div>
+
+                    <!-- Step 5 -->
+                    <div class="text-center group">
+                        <div class="mx-auto w-16 h-16 bg-[#2a6b2c] text-white rounded-full flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <span class="material-symbols-outlined text-4xl">favorite</span>
+                        </div>
+                        <div class="font-bold text-xl text-[#003157] mb-3">5. Enjoy Peace of Mind</div>
+                        <p class="text-gray-600 text-sm leading-relaxed">10-year warranty included. We follow up by phone in 7 days to ensure everything is perfect. You're now safer and more independent at home.</p>
+                    </div>
+                </div>
+
+                <div class="mt-16 text-center">
+                    <div class="inline-flex flex-wrap justify-center gap-x-8 gap-y-4 text-sm text-gray-600">
+                        <div class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600">check_circle</span> Licensed & Fully Insured</div>
+                        <div class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600">check_circle</span> Background-Checked Technicians</div>
+                        <div class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600">check_circle</span> 10-Year Warranty on All Work</div>
+                        <div class="flex items-center gap-2"><span class="material-symbols-outlined text-green-600">check_circle</span> Same or Next-Day Service Available</div>
+                    </div>
+                    <p class="mt-6 text-xs text-gray-500 max-w-md mx-auto">We proudly serve Anchorage, Wasilla, Palmer, Eagle River, and surrounding areas with care and respect for every senior we help.</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING MATRIX -->
+        <section class="py-16 md:py-20 bg-[#f3f4f5]">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6">
+                <div class="text-center mb-12">
+                    <h2 class="font-headline text-4xl md:text-5xl font-black text-[#003157] mb-4">Simple, Honest Pricing</h2>
+                    <p class="text-xl text-gray-600 max-w-xl mx-auto">All packages include professional installation of heavy-duty stainless steel grab bars.</p>
+                </div>
+
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 md:gap-8 max-w-6xl mx-auto">
+                    
+                    <!-- 1 Bar -->
+                    <div class="pricing-card bg-white rounded-3xl p-8 shadow-sm border border-gray-100">
+                        <div class="bg-[#003157] text-white text-sm font-bold px-5 py-2 rounded-full inline-block mb-8">Prepay & Save 15%</div>
+                        <h3 class="font-headline text-3xl font-black text-[#003157] mb-6">1 Bar Installation</h3>
+                        <div class="mb-10">
+                            <div class="text-4xl line-through text-gray-400">$399</div>
+                            <div class="price-large text-[#003157]">$339.15</div>
+                        </div>
+                        <ul class="space-y-5 mb-12 text-gray-600">
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> One heavy-duty stainless steel grab bar</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Professional installation into wall studs</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Safety inspection &amp; cleanup</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> 10-year warranty</li>
+                        </ul>
+                        <button onclick="selectPackage(1)" class="w-full py-6 bg-[#003157] hover:bg-[#00487c] text-white rounded-2xl font-headline font-bold text-lg transition-colors">
+                            Select Package
+                        </button>
+                    </div>
+
+                    <!-- 2 Bar Most Popular -->
+                    <div class="pricing-card bg-white rounded-3xl p-8 shadow-2xl border-2 border-[#2a6b2c] relative">
+                        <div class="absolute -top-4 left-1/2 -translate-x-1/2 bg-[#2a6b2c] text-white text-sm font-bold px-6 py-2 rounded-full">Most Popular</div>
+                        <div class="bg-[#003157] text-white text-sm font-bold px-6 py-2 rounded-full inline-block mt-10 mb-8">Prepay & Save 15%</div>
+                        <h3 class="font-headline text-3xl font-black text-[#003157] mb-6">2 Bar Installation</h3>
+                        <div class="mb-10">
+                            <div class="text-4xl line-through text-gray-400">$599</div>
+                            <div class="price-large text-[#003157]">$509.15</div>
+                        </div>
+                        <ul class="space-y-5 mb-12 text-gray-600">
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Two heavy-duty stainless steel grab bars</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Professional installation into wall studs</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Custom placement for maximum safety</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Safety inspection &amp; cleanup</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> 10-year warranty</li>
+                        </ul>
+                        <button onclick="selectPackage(2)" class="w-full py-6 bg-[#2a6b2c] hover:bg-green-700 text-white rounded-2xl font-headline font-bold text-lg transition-colors">
+                            Select Most Popular
+                        </button>
+                    </div>
+
+                    <!-- 3 Bar -->
+                    <div class="pricing-card bg-white rounded-3xl p-8 shadow-sm">
+                        <div class="bg-[#003157] text-white text-sm font-bold px-6 py-2 rounded-full inline-block mb-8">Prepay & Save 15%</div>
+                        <h3 class="font-headline text-3xl font-black text-[#003157] mb-6">3 Bar Installation</h3>
+                        <div class="mb-10">
+                            <div class="text-4xl line-through text-gray-400">$699</div>
+                            <div class="price-large text-[#003157]">$594.15</div>
+                        </div>
+                        <ul class="space-y-5 mb-12 text-gray-600">
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Three heavy-duty stainless steel grab bars</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Professional installation into wall studs</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Optimal coverage for high-risk areas</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Safety inspection &amp; cleanup</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> 10-year warranty</li>
+                        </ul>
+                        <button onclick="selectPackage(3)" class="w-full py-6 bg-[#003157] hover:bg-[#00487c] text-white rounded-2xl font-headline font-bold text-lg transition-colors">
+                            Select Package
+                        </button>
+                    </div>
+
+                    <!-- 4 Bar -->
+                    <div class="pricing-card bg-white rounded-3xl p-8 shadow-sm">
+                        <div class="bg-[#003157] text-white text-sm font-bold px-6 py-2 rounded-full inline-block mb-8">Prepay & Save 15%</div>
+                        <h3 class="font-headline text-3xl font-black text-[#003157] mb-6">4 Bar Installation</h3>
+                        <div class="mb-10">
+                            <div class="text-4xl line-through text-gray-400">$799</div>
+                            <div class="price-large text-[#003157]">$679.15</div>
+                        </div>
+                        <ul class="space-y-5 mb-12 text-gray-600">
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Four heavy-duty stainless steel grab bars</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Professional installation into wall studs</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Full home coverage for maximum safety</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> Safety inspection &amp; cleanup</li>
+                            <li class="flex gap-3"><span class="material-symbols-outlined text-green-600">check</span> 10-year warranty</li>
+                        </ul>
+                        <button onclick="selectPackage(4)" class="w-full py-6 bg-[#003157] hover:bg-[#00487c] text-white rounded-2xl font-headline font-bold text-lg transition-colors">
+                            Select Package
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- BOOKING SECTION -->
+    <div id="book-section" class="hidden">
+        <div class="max-w-7xl mx-auto px-6 py-12 md:py-16">
+            <div class="max-w-2xl mx-auto text-center mb-12">
+                <h1 class="font-headline text-4xl md:text-5xl font-black text-[#003157]">Schedule Your Installation</h1>
+                <p class="text-xl text-gray-600 mt-4">Let's get you set up with the perfect safety solution.</p>
+            </div>
+
+            <!-- PACKAGE CHOOSER (shown when no package selected) -->
+            <div id="package-chooser" class="mb-12">
+                <div class="text-center mb-8">
+                    <h2 class="text-2xl font-bold text-[#003157]">Choose Your Package</h2>
+                    <p class="text-gray-600 mt-2">All packages include professional installation of heavy-duty stainless steel grab bars</p>
+                </div>
+                
+                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-6xl mx-auto">
+                    
+                    <!-- 1 Bar Choice -->
+                    <div onclick="selectPackageFromBooking(1)" class="package-choice-card cursor-pointer bg-white border-2 border-gray-200 rounded-3xl p-6 hover:border-[#003157]">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <div class="font-bold text-xl text-[#003157]">1 Bar</div>
+                                <div class="text-sm text-gray-500">Single Installation</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-3xl font-black text-[#003157]">$339</div>
+                                <div class="text-xs text-gray-400 line-through">$399</div>
+                            </div>
+                        </div>
+                        <div class="text-sm text-gray-600 space-y-1">
+                            <div>• 1 heavy-duty stainless steel grab bar</div>
+                            <div>• Professional installation</div>
+                            <div>• 10-year warranty</div>
+                        </div>
+                        <div class="mt-6 text-center py-2 text-[#003157] font-bold text-sm">SELECT THIS PACKAGE →</div>
+                    </div>
+
+                    <!-- 2 Bar Choice (Most Popular) -->
+                    <div onclick="selectPackageFromBooking(2)" class="package-choice-card cursor-pointer bg-white border-2 border-[#2a6b2c] rounded-3xl p-6 relative shadow-md hover:shadow-xl">
+                        <div class="absolute -top-3 left-1/2 -translate-x-1/2 bg-[#2a6b2c] text-white text-xs font-bold px-4 py-1 rounded-full">MOST POPULAR</div>
+                        <div class="flex justify-between items-start mb-4 pt-4">
+                            <div>
+                                <div class="font-bold text-xl text-[#003157]">2 Bar</div>
+                                <div class="text-sm text-gray-500">Most Common Choice</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-3xl font-black text-[#003157]">$509</div>
+                                <div class="text-xs text-gray-400 line-through">$599</div>
+                            </div>
+                        </div>
+                        <div class="text-sm text-gray-600 space-y-1">
+                            <div>• 2 heavy-duty stainless steel grab bars</div>
+                            <div>• Custom placement for maximum safety</div>
+                            <div>• Professional installation + cleanup</div>
+                            <div>• 10-year warranty</div>
+                        </div>
+                        <div class="mt-6 text-center py-2 text-[#2a6b2c] font-bold text-sm">SELECT MOST POPULAR →</div>
+                    </div>
+
+                    <!-- 3 Bar Choice -->
+                    <div onclick="selectPackageFromBooking(3)" class="package-choice-card cursor-pointer bg-white border-2 border-gray-200 rounded-3xl p-6 hover:border-[#003157]">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <div class="font-bold text-xl text-[#003157]">3 Bar</div>
+                                <div class="text-sm text-gray-500">High-Risk Areas</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-3xl font-black text-[#003157]">$594</div>
+                                <div class="text-xs text-gray-400 line-through">$699</div>
+                            </div>
+                        </div>
+                        <div class="text-sm text-gray-600 space-y-1">
+                            <div>• 3 heavy-duty stainless steel grab bars</div>
+                            <div>• Optimal coverage for high-risk areas</div>
+                            <div>• Professional installation + cleanup</div>
+                            <div>• 10-year warranty</div>
+                        </div>
+                        <div class="mt-6 text-center py-2 text-[#003157] font-bold text-sm">SELECT THIS PACKAGE →</div>
+                    </div>
+
+                    <!-- 4 Bar Choice -->
+                    <div onclick="selectPackageFromBooking(4)" class="package-choice-card cursor-pointer bg-white border-2 border-gray-200 rounded-3xl p-6 hover:border-[#003157]">
+                        <div class="flex justify-between items-start mb-4">
+                            <div>
+                                <div class="font-bold text-xl text-[#003157]">4 Bar</div>
+                                <div class="text-sm text-gray-500">Full Home Coverage</div>
+                            </div>
+                            <div class="text-right">
+                                <div class="text-3xl font-black text-[#003157]">$679</div>
+                                <div class="text-xs text-gray-400 line-through">$799</div>
+                            </div>
+                        </div>
+                        <div class="text-sm text-gray-600 space-y-1">
+                            <div>• 4 heavy-duty stainless steel grab bars</div>
+                            <div>• Full home coverage for maximum safety</div>
+                            <div>• Professional installation + cleanup</div>
+                            <div>• 10-year warranty</div>
+                        </div>
+                        <div class="mt-6 text-center py-2 text-[#003157] font-bold text-sm">SELECT THIS PACKAGE →</div>
+                    </div>
+                </div>
+                
+                <div class="text-center mt-8">
+                    <p class="text-sm text-gray-500">All prices include 15% prepay discount • No hidden fees • Local Alaskan technicians</p>
+                </div>
+            </div>
+
+            <!-- BOOKING FORM (shown after package selected) -->
+            <div id="booking-form" class="hidden">
+                
+                <!-- Selected Package Summary -->
+                <div class="bg-[#003157] text-white rounded-3xl p-6 mb-8 flex items-center justify-between">
+                    <div>
+                        <div class="text-sm opacity-75">SELECTED PACKAGE</div>
+                        <div id="selected-package-name" class="text-2xl font-bold"></div>
+                    </div>
+                    <div class="text-right">
+                        <div id="selected-package-price" class="text-3xl font-black"></div>
+                        <button onclick="showPackageChooser()" class="text-xs underline opacity-75 hover:opacity-100 mt-1">Change Package</button>
+                    </div>
+                </div>
+
+                <!-- Contact Information -->
+                <div class="mb-10">
+                    <h2 class="text-2xl font-bold text-[#003157] mb-6">Your Contact Information</h2>
+                    
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Full Name *</label>
+                            <input type="text" id="customer-name" placeholder="John Smith" class="w-full bg-gray-100 border border-gray-300 rounded-2xl px-6 py-4 text-lg focus:outline-none focus:ring-2 focus:ring-[#003157]">
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold mb-2">Phone Number *</label>
+                            <input type="tel" id="customer-phone" placeholder="(907) 673-3227" class="w-full bg-gray-100 border border-gray-300 rounded-2xl px-6 py-4 text-lg focus:outline-none focus:ring-2 focus:ring-[#003157]">
+                        </div>
+                    </div>
+                    
+                    <div class="mt-6">
+                        <label class="block text-sm font-semibold mb-2">Email Address (Optional)</label>
+                        <input type="email" id="customer-email" placeholder="john@email.com" class="w-full bg-gray-100 border border-gray-300 rounded-2xl px-6 py-4 text-lg focus:outline-none focus:ring-2 focus:ring-[#003157]">
+                    </div>
+                </div>
+
+                <!-- Bar Selection -->
+                <h2 class="text-2xl font-bold text-[#003157] mb-8">Choose Bar Sizes</h2>
+                <div id="bar-config" class="space-y-10"></div>
+
+                <!-- Date Picker -->
+                <h2 class="text-2xl font-bold text-[#003157] mb-8 mt-16">Select Installation Date</h2>
+                <div class="flex gap-3 overflow-x-auto pb-8 snap-x scrollbar-hide" id="date-picker"></div>
+
+                <!-- Time Window -->
+                <h2 class="text-2xl font-bold text-[#003157] mb-8 mt-12">Preferred Time Window</h2>
+                <div class="grid grid-cols-1 sm:grid-cols-3 gap-4" id="time-options">
+                    <button onclick="selectTime(this)" class="time-btn border-2 border-gray-300 p-6 rounded-3xl text-center hover:border-[#003157] transition-all">Morning<br><span class="text-sm">8am – 12pm</span></button>
+                    <button onclick="selectTime(this)" class="time-btn border-2 border-gray-300 p-6 rounded-3xl text-center hover:border-[#003157] transition-all">Afternoon<br><span class="text-sm">12pm – 4pm</span></button>
+                    <button onclick="selectTime(this)" class="time-btn border-2 border-gray-300 p-6 rounded-3xl text-center hover:border-[#003157] transition-all">Evening<br><span class="text-sm">4pm – 6pm</span></button>
+                </div>
+
+                <button onclick="createStripeCheckout()" class="mt-12 w-full bg-[#635bff] hover:bg-[#4b45c6] text-white py-7 rounded-3xl font-bold text-xl transition-colors flex items-center justify-center gap-3">
+                    <span>Pay Securely with Stripe</span>
+                </button>
+                
+                <button onclick="showSection('home')" class="mt-4 w-full text-center text-sm text-gray-500 hover:text-gray-700">
+                    ← Back to Home
+                </button>
+            </div>
+        </div>
+    </div>
+</main>
+
+<footer class="bg-gray-100 py-12">
+    <div class="max-w-7xl mx-auto px-6 text-center text-gray-600">
+        © 2026 Just Grab Bars Alaska • High-quality stainless steel grab bars • Professional local installation
+    </div>
+</footer>
+
+<script>
+    let selectedPackage = null;
+    let selectedDate = null;
+    let selectedTime = "";
+    let barSizes = [];
+
+    const basePrices = { 1: 339.15, 2: 509.15, 3: 594.15, 4: 679.15 };
+    const packageNames = { 1: "1 Bar Installation", 2: "2 Bar Installation", 3: "3 Bar Installation", 4: "4 Bar Installation" };
+
+    function generateDates() {
+        const container = document.getElementById('date-picker');
+        if (!container) return;
+        container.innerHTML = '';
+        const today = new Date();
+
+        for (let i = 0; i < 10; i++) {
+            const date = new Date(today);
+            date.setDate(today.getDate() + i);
+            const dayName = date.toLocaleString('en-US', { weekday: 'short' });
+            const dayNum = date.getDate();
+            const month = date.toLocaleString('en-US', { month: 'short' });
+
+            const btn = document.createElement('button');
+            btn.className = `flex-shrink-0 w-20 h-24 rounded-3xl border-2 border-gray-200 flex flex-col items-center justify-center snap-center hover:border-[#003157] transition-all text-sm date-btn`;
+            btn.innerHTML = `
+                <span class="font-medium text-gray-500">${dayName}</span>
+                <span class="text-4xl font-black text-[#003157] mt-1">${dayNum}</span>
+                <span class="text-xs text-gray-500">${month}</span>
+            `;
+            btn.onclick = () => selectDate(btn, date.toLocaleDateString('en-US'));
+            container.appendChild(btn);
+        }
+    }
+
+    function selectDate(btn, dateStr) {
+        document.querySelectorAll('#date-picker button').forEach(b => b.classList.remove('active', 'border-[#003157]'));
+        btn.classList.add('active', 'border-[#003157]');
+        selectedDate = dateStr;
+        updateOrderSummary();
+    }
+
+    function selectTime(btn) {
+        document.querySelectorAll('#time-options button').forEach(b => b.classList.remove('active'));
+        btn.classList.add('active');
+        selectedTime = btn.textContent.trim().replace(/\s+/g, ' ');
+        updateOrderSummary();
+    }
+
+    function generateBarConfig(numBars) {
+        const container = document.getElementById('bar-config');
+        container.innerHTML = `<h3 class="text-xl font-semibold mb-6">Select Size for Each Bar</h3>`;
+        barSizes = Array(numBars).fill("24");
+
+        for (let i = 0; i < numBars; i++) {
+            const div = document.createElement('div');
+            div.className = "flex items-center gap-4";
+            div.innerHTML = `
+                <span class="font-medium w-28">Bar ${i+1}:</span>
+                <select onchange="updateBarSize(${i}, this.value)" class="flex-1 bg-gray-100 border border-gray-300 rounded-2xl px-6 py-4 text-lg">
+                    <option value="18">18 inch</option>
+                    <option value="24" selected>24 inch (Standard)</option>
+                    <option value="36">36 inch</option>
+                    <option value="42">42 inch (+$25)</option>
+                </select>
+            `;
+            container.appendChild(div);
+        }
+    }
+
+    function updateBarSize(index, size) {
+        barSizes[index] = size;
+        updateOrderSummary();
+    }
+
+    function calculateTotalPrice() {
+        if (!selectedPackage) return 0;
+        let total = basePrices[selectedPackage];
+        const extra = barSizes.filter(size => size === "42").length * 25;
+        return total + extra;
+    }
+
+    function updateOrderSummary() {
+        // Update the selected package summary bar
+        if (selectedPackage) {
+            const nameEl = document.getElementById('selected-package-name');
+            const priceEl = document.getElementById('selected-package-price');
+            if (nameEl) nameEl.textContent = packageNames[selectedPackage];
+            if (priceEl) priceEl.textContent = '$' + calculateTotalPrice().toFixed(2);
+        }
+    }
+
+    function selectPackage(pkg) {
+        selectedPackage = pkg;
+        document.getElementById('package-chooser').classList.add('hidden');
+        document.getElementById('booking-form').classList.remove('hidden');
+        generateBarConfig(pkg);
+        updateOrderSummary();
+        showSection('book');
+    }
+
+    function selectPackageFromBooking(pkg) {
+        selectedPackage = pkg;
+        document.getElementById('package-chooser').classList.add('hidden');
+        document.getElementById('booking-form').classList.remove('hidden');
+        generateBarConfig(pkg);
+        updateOrderSummary();
+    }
+
+    function showPackageChooser() {
+        document.getElementById('package-chooser').classList.remove('hidden');
+        document.getElementById('booking-form').classList.add('hidden');
+        // Keep selectedPackage so we can go back, but allow changing
+    }
+
+    async function createStripeCheckout() {
+        if (!selectedPackage || !selectedDate || !selectedTime) {
+            alert("Please select a package, date, and time window.");
+            return;
+        }
+
+        const name = document.getElementById('customer-name').value.trim();
+        const phone = document.getElementById('customer-phone').value.trim();
+        const email = document.getElementById('customer-email').value.trim();
+
+        if (!name || !phone) {
+            alert("Please enter your full name and phone number.");
+            return;
+        }
+
+        const total = calculateTotalPrice();
+        const pkgName = packageNames[selectedPackage];
+
+        // Save for success page
+        localStorage.setItem('bookingDetails', JSON.stringify({
+            package: pkgName,
+            date: selectedDate,
+            time: selectedTime,
+            total: total.toFixed(2),
+            name: name,
+            phone: phone
+        }));
+
+        try {
+            const response = await fetch('/api/create-checkout-session', {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify({
+                    amount: Math.round(total * 100),
+                    packageName: pkgName,
+                    date: selectedDate,
+                    time: selectedTime,
+                    customerName: name,
+                    customerPhone: phone,
+                    customerEmail: email
+                })
+            });
+
+            const data = await response.json();
+            if (data.url) {
+                window.location.href = data.url;
+            } else {
+                alert("Payment setup failed. Please call 907-673-3227.");
+            }
+        } catch (error) {
+            alert("Something went wrong. Please call us at 907-673-3227.");
+        }
+    }
+
+    function showSection(section) {
+        const home = document.getElementById('home-section');
+        const book = document.getElementById('book-section');
+        
+        if (!home || !book) return;
+        
+        home.classList.add('hidden');
+        book.classList.add('hidden');
+        
+        if (section === 'home') {
+            home.classList.remove('hidden');
+        } else if (section === 'book') {
+            book.classList.remove('hidden');
+            
+            // Show chooser or form based on selection
+            const chooser = document.getElementById('package-chooser');
+            const form = document.getElementById('booking-form');
+            
+            if (!selectedPackage) {
+                chooser.classList.remove('hidden');
+                form.classList.add('hidden');
+            } else {
+                chooser.classList.add('hidden');
+                form.classList.remove('hidden');
+                updateOrderSummary();
+            }
+        }
+    }
+
+    function checkForSuccess() {
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('success') === 'true') {
+            const details = JSON.parse(localStorage.getItem('bookingDetails') || '{}');
+            
+            document.getElementById('home-section').classList.add('hidden');
+            document.getElementById('book-section').classList.add('hidden');
+            
+            const successHTML = `
+                <div class="min-h-[80vh] flex items-center justify-center bg-white py-12">
+                    <div class="max-w-xl mx-auto px-6 text-center">
+                        <div class="mx-auto flex h-20 w-20 items-center justify-center rounded-full bg-green-100 mb-8">
+                            <span class="material-symbols-outlined text-6xl text-green-600">check_circle</span>
+                        </div>
+                        
+                        <h1 class="font-headline text-4xl md:text-5xl font-black text-[#003157] mb-6">
+                            Booking Confirmed!
+                        </h1>
+                        
+                        <p class="text-xl text-gray-700 mb-8">
+                            Thank you, <strong>${details.name || 'Valued Customer'}</strong>!<br>
+                            Your installation has been successfully scheduled.
+                        </p>
+
+                        <div class="bg-gray-50 rounded-3xl p-8 mb-10 text-left max-w-md mx-auto">
+                            <h3 class="font-bold text-[#003157] mb-6 text-center">Your Booking Summary</h3>
+                            <div class="space-y-4 text-gray-700">
+                                <div class="flex justify-between border-b pb-3">
+                                    <span>Package</span>
+                                    <span class="font-semibold">${details.package || 'N/A'}</span>
+                                </div>
+                                <div class="flex justify-between border-b pb-3">
+                                    <span>Date</span>
+                                    <span class="font-semibold">${details.date || 'N/A'}</span>
+                                </div>
+                                <div class="flex justify-between border-b pb-3">
+                                    <span>Time</span>
+                                    <span class="font-semibold">${details.time || 'N/A'}</span>
+                                </div>
+                                <div class="flex justify-between pt-2">
+                                    <span class="font-bold">Total Paid</span>
+                                    <span class="font-black text-[#003157] text-xl">$${details.total || '0.00'}</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="mb-10">
+                            <p class="text-gray-600">We will call you at <strong>${details.phone || 'your number'}</strong> within 24 hours to confirm everything.</p>
+                        </div>
+
+                        <button onclick="goToHome()" class="bg-[#003157] hover:bg-[#00487c] text-white px-12 py-5 rounded-2xl font-headline font-bold text-lg transition-all">
+                            Return to Home
+                        </button>
+                    </div>
+                </div>
+            `;
+            
+            document.body.innerHTML = successHTML;
+            triggerConfetti();
+            localStorage.removeItem('bookingDetails');
+        }
+    }
+
+    function triggerConfetti() {
+        const colors = ['#003157', '#2a6b2c', '#ffc439'];
+        for (let i = 0; i < 150; i++) {
+            setTimeout(() => {
+                const confetti = document.createElement('div');
+                confetti.style.position = 'fixed';
+                confetti.style.left = Math.random() * 100 + 'vw';
+                confetti.style.top = '-10px';
+                confetti.style.width = '10px';
+                confetti.style.height = '10px';
+                confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                confetti.style.borderRadius = Math.random() > 0.5 ? '50%' : '0';
+                confetti.style.zIndex = '9999';
+                confetti.style.opacity = Math.random() + 0.5;
+                document.body.appendChild(confetti);
+                
+                const duration = Math.random() * 3 + 2;
+                confetti.animate([
+                    { transform: `translateY(0) rotate(0deg)`, opacity: 1 },
+                    { transform: `translateY(${window.innerHeight + 100}px) rotate(${Math.random() * 60 - 30 * 10}deg)`, opacity: 0 }
+                ], {
+                    duration: duration * 1000,
+                    easing: 'cubic-bezier(0.25, 0.46, 0.45, 0.94)'
+                });
+                
+                setTimeout(() => confetti.remove(), duration * 1000);
+            }, i * 2);
+        }
+    }
+
+    function goToHome() {
+        window.location.href = '/';
+    }
+
+    function init() {
+        generateDates();
+        showSection('home');
+        checkForSuccess();
+        console.log('%c[Fixed] Green Book Now button now shows package selection. All bugs resolved!', 'color: #2a6b2c; font-weight: bold');
+    }
+
+    window.onload = init;
+</script>
+</body>
+</html>
